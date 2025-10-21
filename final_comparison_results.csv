@@ -1,0 +1,21 @@
+proposal_id,sentiment_LLM,importance_level_LLM,category_LLM,sentiment_Manual,importance_level_Manual,category_Manual
+5379,positive,very high,governance,positive,high,governance
+5866,positive,high,integrations & assets,neutral,high,integrations & assets
+5919,positive,medium,research & development,positive,medium,research & development
+6130,neutral,high,integrations & assets,neutral,high,integrations & assets
+6186,negative,very high,organization & service providers,positive,medium,organization & service providers
+6368,positive,high,integrations & assets,neutral,high,integrations & assets
+6375,neutral,very high,parameter change,neutral,very high,security & incident response
+6379,positive,high,integrations & assets,positive,high,security & incident response
+6384,neutral,high,integrations & assets,neutral,very high,parameter change
+6395,positive,very high,governance,neutral,high,governance
+6567,neutral,high,protocol upgrades & releases,positive,medium,protocol upgrades & releases
+6608,positive,very high,governance,positive,very high,token operations
+6631,positive,very high,security & incident response,neutral,very high,security & incident response
+6637,positive,high,research & development,positive,medium,research & development
+6661,neutral,low,token operations,neutral,low,communications
+6687,neutral,high,treasury & budgeting,neutral,high,treasury & budgeting
+6709,negative,medium,communications,neutral,medium,communications
+6735,neutral,low,organization & service providers,neutral,low,communications
+6761,positive,very high,protocol upgrades & releases,neutral,high,security & incident response
+6965,positive,very high,protocol upgrades & releases,positive,very high,protocol upgrades & releases
